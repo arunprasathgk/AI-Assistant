@@ -1,0 +1,8 @@
+streamlit
+sqlite3
+anthropic
+google-generativeai
+openai
+python-dotenv
+pydantic
+requests
